@@ -1,0 +1,9 @@
+{
+  "id": "1436ba9b-770e-4f80-b2f3-6130ee65f061",
+  "template": "empty",
+  "modules": {
+    "Abp.ChatModule": {
+      "path": "Abp.ChatModule.abpmdl"
+    }
+  }
+}

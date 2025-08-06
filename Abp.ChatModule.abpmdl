@@ -1,0 +1,58 @@
+{
+  "folders": {
+    "items": {
+      "src": {},
+      "test": {}
+    }
+  },
+  "packages": {
+    "Abp.ChatModule.Domain": {
+      "path": "src/Abp.ChatModule.Domain/Abp.ChatModule.Domain.abppkg",
+      "folder": "src"
+    },
+    "Abp.ChatModule.Application.Contracts": {
+      "path": "src/Abp.ChatModule.Application.Contracts/Abp.ChatModule.Application.Contracts.abppkg",
+      "folder": "src"
+    },
+    "Abp.ChatModule.Application": {
+      "path": "src/Abp.ChatModule.Application/Abp.ChatModule.Application.abppkg",
+      "folder": "src"
+    },
+    "Abp.ChatModule.EntityFrameworkCore": {
+      "path": "src/Abp.ChatModule.EntityFrameworkCore/Abp.ChatModule.EntityFrameworkCore.abppkg",
+      "folder": "src"
+    },
+    "Abp.ChatModule.HttpApi": {
+      "path": "src/Abp.ChatModule.HttpApi/Abp.ChatModule.HttpApi.abppkg",
+      "folder": "src"
+    },
+    "Abp.ChatModule.HttpApi.Client": {
+      "path": "src/Abp.ChatModule.HttpApi.Client/Abp.ChatModule.HttpApi.Client.abppkg",
+      "folder": "src"
+    },
+    "Abp.ChatModule.TestBase": {
+      "path": "test/Abp.ChatModule.TestBase/Abp.ChatModule.TestBase.abppkg",
+      "folder": "test"
+    },
+    "Abp.ChatModule.EntityFrameworkCore.Tests": {
+      "path": "test/Abp.ChatModule.EntityFrameworkCore.Tests/Abp.ChatModule.EntityFrameworkCore.Tests.abppkg",
+      "folder": "test"
+    },
+    "Abp.ChatModule.Domain.Tests": {
+      "path": "test/Abp.ChatModule.Domain.Tests/Abp.ChatModule.Domain.Tests.abppkg",
+      "folder": "test"
+    },
+    "Abp.ChatModule.Application.Tests": {
+      "path": "test/Abp.ChatModule.Application.Tests/Abp.ChatModule.Application.Tests.abppkg",
+      "folder": "test"
+    },
+    "Abp.ChatModule.Domain.Shared": {
+      "path": "src/Abp.ChatModule.Domain.Shared/Abp.ChatModule.Domain.Shared.abppkg",
+      "folder": "src"
+    },
+    "Abp.ChatModule.Installer": {
+       "path": "src/Abp.ChatModule.Installer/Abp.ChatModule.Installer.abppkg",
+       "folder": "src"
+    }
+  }
+}
